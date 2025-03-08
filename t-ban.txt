@@ -1,1 +1,2 @@
-
+echo
+figlet -f ASCII-Shadow '     TEST' |lolcat -t 
